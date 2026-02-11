@@ -1,0 +1,50 @@
+# Visual Studio folder
+.vs/
+
+# Build folders
+Debug/
+Release/
+x64/
+x86/
+build/
+out/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Visual Studio generated files
+*.VC.db
+*.VC.opendb
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Compiled objects
+*.obj
+*.o
+*.lo
+*.slo
+*.pch
+*.pdb
+*.ilk
+*.idb
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS files
+.DS_Store
+Thumbs.db
